@@ -9,7 +9,7 @@
     "https://bsf.sa/arabic/personal/cards/offers/restaurants",
     "https://bsf.sa/arabic/personal/cards/offers/entertainment"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-03",
   "fetchedCount": 45,
   "previousCount": 45,
   "offers": [
@@ -549,7 +549,7 @@
       "cards": [],
       "cardText": "",
       "promoCode": null,
-      "expiryDate": "2026-12-15",
+      "expiryDate": "2026-12-19",
       "status": "active",
       "notes": "احصل على خصم إضافي 30% لدى iHerb باستخدام الرمز الترويجي BSF30، بحد أقصى 350 ريال على الطلبات بقيمة 500 ريال أو أكثر، عند الدفع بالبطاقات الائتمانية من البنك السعودي الفرنسي.",
       "terms": [],
