@@ -9,7 +9,7 @@
     "https://bsf.sa/arabic/personal/cards/offers/restaurants",
     "https://bsf.sa/arabic/personal/cards/offers/entertainment"
   ],
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "fetchedCount": 45,
   "previousCount": 45,
   "offers": [
@@ -269,23 +269,6 @@
       "source": "bsf-offers-pages-scraper"
     },
     {
-      "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-travel-tilal-alriyadh-hotel",
-      "merchant": "فندق تلال الرياض",
-      "title": "فندق تلال الرياض",
-      "category": "السفر",
-      "discount": "خصم 15%",
-      "cards": [],
-      "cardText": "",
-      "promoCode": null,
-      "expiryDate": "2026-12-01",
-      "status": "active",
-      "notes": "احصل على خصم 15% من فندق تلال الرياض عند استخدام بطاقات BSF الائتمانية ومدى",
-      "terms": [],
-      "link": "https://bsf.sa/arabic/personal/cards/offers/travel/tilal-alriyadh-hotel",
-      "imageUrl": "https://bsf.sa/ContentFiles/12962Image.jpg",
-      "source": "bsf-offers-pages-scraper"
-    },
-    {
       "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-travel-shangri-la-hotels-and-resorts-jeddah",
       "merchant": "منتجعات وفنادق شانغريلا جدة",
       "title": "منتجعات وفنادق شانغريلا جدة",
@@ -337,6 +320,23 @@
       "source": "bsf-offers-pages-scraper"
     },
     {
+      "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-travel-smart-holidays",
+      "merchant": "سمارت هوليدايز",
+      "title": "سمارت هوليدايز",
+      "category": "السفر",
+      "discount": "خصم 12%",
+      "cards": [],
+      "cardText": "",
+      "promoCode": null,
+      "expiryDate": "2027-01-20",
+      "status": "active",
+      "notes": "استمتع بخصم 12% سمارت هوليدايز عند الدفع ببطاقات البنك السعودي الفرنسي المؤهلة BSF الائتمانية ومدى",
+      "terms": [],
+      "link": "https://bsf.sa/arabic/personal/cards/offers/travel/smart-holidays",
+      "imageUrl": "https://bsf.sa/ContentFiles/13097Image.jpg",
+      "source": "bsf-offers-pages-scraper"
+    },
+    {
       "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-live-well-the-healthy-home",
       "merchant": "The healthy home",
       "title": "The healthy home",
@@ -368,23 +368,6 @@
       "terms": [],
       "link": "https://bsf.sa/arabic/personal/cards/offers/live-well/lifeways-clinics",
       "imageUrl": "https://bsf.sa/ContentFiles/12744Image.jpg",
-      "source": "bsf-offers-pages-scraper"
-    },
-    {
-      "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-live-well-symphony-clinic",
-      "merchant": "عيادات سيمفوني",
-      "title": "عيادات سيمفوني",
-      "category": "أسلوب حياة",
-      "discount": "",
-      "cards": [],
-      "cardText": "",
-      "promoCode": null,
-      "expiryDate": "2026-12-01",
-      "status": "active",
-      "notes": "احصل على خصم يصل الى 15% لدى عيادات سيمفوني عند استخدامك بطاقات BSF الائتمانية ومسبقة الدفع ومدى",
-      "terms": [],
-      "link": "https://bsf.sa/arabic/personal/cards/offers/live-well/symphony-clinic",
-      "imageUrl": "https://bsf.sa/ContentFiles/12851Image.png",
       "source": "bsf-offers-pages-scraper"
     },
     {
@@ -473,6 +456,23 @@
       "source": "bsf-offers-pages-scraper"
     },
     {
+      "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-live-well-valeo-health",
+      "merchant": "فاليو للصحة",
+      "title": "فاليو للصحة",
+      "category": "أسلوب حياة",
+      "discount": "خصم 20%",
+      "cards": [],
+      "cardText": "",
+      "promoCode": null,
+      "expiryDate": "2026-12-31",
+      "status": "active",
+      "notes": "احصل على خصم 20% لدى Valeo Healthعند الدفع باستخدام بطاقات البنك السعودي الفرنسي BSF ماستركارد الائتمانية",
+      "terms": [],
+      "link": "https://bsf.sa/arabic/personal/cards/offers/live-well/-valeo-health",
+      "imageUrl": "https://bsf.sa/ContentFiles/13027Image.jpg",
+      "source": "bsf-offers-pages-scraper"
+    },
+    {
       "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-shopping-farfetch",
       "merchant": "Farfetch",
       "title": "Farfetch",
@@ -551,7 +551,7 @@
       "promoCode": null,
       "expiryDate": "2026-12-19",
       "status": "active",
-      "notes": "احصل على خصم إضافي 30% لدى iHerb باستخدام الرمز الترويجي BSF30، بحد أقصى 350 ريال على الطلبات بقيمة 500 ريال أو أكثر، عند الدفع بالبطاقات الائتمانية من البنك السعودي الفرنسي.",
+      "notes": "احصل على خصم إضافي 30% لدى iHerb باستخدام الرمز الترويجي \" 30BSF \" عند الدفع ببطاقات البنك السعودي الفرنسي الائتمانية",
       "terms": [],
       "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/iherb",
       "imageUrl": "https://bsf.sa/ContentFiles/12317Image.jpg",
