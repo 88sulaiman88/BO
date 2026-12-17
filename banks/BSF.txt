@@ -9,7 +9,7 @@
     "https://bsf.sa/arabic/personal/cards/offers/restaurants",
     "https://bsf.sa/arabic/personal/cards/offers/entertainment"
   ],
-  "lastChecked": "2026-12-16",
+  "lastChecked": "2026-12-17",
   "fetchedCount": 45,
   "previousCount": 45,
   "offers": [
@@ -24,7 +24,7 @@
       "promoCode": null,
       "expiryDate": "2026-12-20",
       "status": "active",
-      "notes": "استمتع بخصم 25% على التصاميم الخاصة و 30% على الاكسسوارات الرجالية لدى متاجر لومار عند الدفع ببطاقات البنك السعودي الفرنسي المؤهلة الائتمانية أو مدى",
+      "notes": "استمتع بخصم 25% على التصاميم الخاصة و30% على الاكسسوارات الرجالية لدى متاجر لومار عند الدفع ببطاقات البنك السعودي الفرنسي المؤهلة الائتمانية أو مدى",
       "terms": [],
       "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/lomar",
       "imageUrl": "https://bsf.sa/ContentFiles/13191Image.jpg",
@@ -571,7 +571,7 @@
       "notes": "خصم 25% مقدم من ليتل فلورا لجميع حاملي بطاقة BSF الائتمانية أو مدى باستخدام الرمز الترويجي BSF25",
       "terms": [],
       "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/little-flora",
-      "imageUrl": "https://bsf.sa/ContentFiles/12439Image.jpg",
+      "imageUrl": "https://bsf.sa/ContentFiles/12439Image.jpg?",
       "source": "bsf-offers-pages-scraper"
     },
     {
