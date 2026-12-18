@@ -9,7 +9,7 @@
     "https://bsf.sa/arabic/personal/cards/offers/restaurants",
     "https://bsf.sa/arabic/personal/cards/offers/entertainment"
   ],
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-18",
   "fetchedCount": 45,
   "previousCount": 45,
   "offers": [
@@ -22,7 +22,7 @@
       "cards": [],
       "cardText": "",
       "promoCode": null,
-      "expiryDate": "2026-12-20",
+      "expiryDate": "2027-12-20",
       "status": "active",
       "notes": "استمتع بخصم 25% على التصاميم الخاصة و30% على الاكسسوارات الرجالية لدى متاجر لومار عند الدفع ببطاقات البنك السعودي الفرنسي المؤهلة الائتمانية أو مدى",
       "terms": [],
@@ -83,8 +83,8 @@
     },
     {
       "id": "bsf-https-bsf-sa-arabic-personal-cards-offers-others-term-deposit-offer",
-      "merchant": "استثمر مع عرض الوديعة لأجل بعائد حتى 6.10%",
-      "title": "استثمر مع عرض الوديعة لأجل بعائد حتى 6.10%",
+      "merchant": "استثمر مع عرض الوديعة لأجل بعائد حتى 6.30%",
+      "title": "استثمر مع عرض الوديعة لأجل بعائد حتى 6.30%",
       "category": "كل العروض",
       "discount": "",
       "cards": [],
@@ -92,7 +92,7 @@
       "promoCode": null,
       "expiryDate": "2026-12-19",
       "status": "active",
-      "notes": "عائد ثابت حتى 6.10% سنوياً عند ربط الوديعة لمدة 6 أشهر\nالعرض حصري ولفترة محدودة عبر تطبيق BSF MOBILE.",
+      "notes": "عائد ثابت حتى 6.30% سنوياً عند ربط الوديعة لمدة 6 أشهر\nالعرض حصري ولفترة محدودة عبر تطبيق BSF MOBILE.",
       "terms": [],
       "link": "https://bsf.sa/arabic/personal/cards/offers/others/term-deposit-offer",
       "imageUrl": "https://bsf.sa/ContentFiles/",
@@ -571,7 +571,7 @@
       "notes": "خصم 25% مقدم من ليتل فلورا لجميع حاملي بطاقة BSF الائتمانية أو مدى باستخدام الرمز الترويجي BSF25",
       "terms": [],
       "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/little-flora",
-      "imageUrl": "https://bsf.sa/ContentFiles/12439Image.jpg?",
+      "imageUrl": "https://bsf.sa/ContentFiles/12439Image.jpg",
       "source": "bsf-offers-pages-scraper"
     },
     {
